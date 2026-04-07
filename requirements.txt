@@ -1,0 +1,6 @@
+# Inferência webcam + Keras (TensorFlow 2)
+# tf-keras = API Keras 2; necessária para vários .h5 legados com TF 2.20+ / Python 3.13
+tensorflow>=2.15.0,<3
+tf-keras>=2.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
